@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=LoraRoboto')
+
+@import url("components/container.css");
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #0a0a0a;
+  color: #eeeeee;
+}
+
+h1, h2, h3 {
+  font-family: 'Lora', serif;
+}
+
+a {
+  text-decoration: none;
+  color: #eeeeee;
+}
+
+img {
+  width: 100%;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav {
+  background-color: #111111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: #7dff00;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul a {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+nav ul a:hover {
+  color: #7dff00;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background-color: #0a0a0a;
+}
+
+.hero h1 {
+  font-size: 80px;
+  color: #7dff00;
+  margin: 0 0 20px 0;
+  line-height: 1;
+}
+
+.hero p {
+  color: #aaaaaa;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   BOUTON
+=========================== */
+
+.bouton {
+  background-color: #7dff00;
+  color: #0a0a0a;
+  padding: 12px 30px;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background-color: #ffffff;
+}
+
+/* ===========================
+   SECTIONS
+=========================== */
+
+.section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.section-sombre {
+  background-color: #111111;
+}
+
+/* ===========================
+   CARTES
+=========================== */
+
+.cartes {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.carte {
+  background-color: #1a1a1a;
+  padding: 30px;
+  width: 280px;
+}
+
+.carte h3 {
+  color: #7dff00;
+  font-size: 22px;
+  margin: 15px 0 10px 0;
+}
+
+.carte p {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+/* ===========================
+   FORMULAIRE
+=========================== */
+
+.formulaire {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-top: 30px;
+}
+
+.formulaire input {
+  padding: 12px 20px;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  color: #eeeeee;
+  width: 280px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+  background-color: #050505;
+  text-align: center;
+  padding: 30px;
+  color: #444444;
+  font-size: 13px;
+}
